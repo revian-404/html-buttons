@@ -8,6 +8,14 @@
         width: 135px;
         font-weight: 500px;
         border: none;
+        cursor: pointer;
+        transition: opacity 0.2s;
+    }
+    .Uber:hover{
+        opacity: 0.8;
+    }
+    .Uber:active{
+        opacity: 0.6;
     }
 </style>
 
@@ -24,6 +32,14 @@
         font-size: medium;
         border-radius:18px;
         border: none;
+        cursor: pointer;
+        transition: background-color 0.15s;
+    }
+    .Amazon:hover{
+        background-color: rgb(225, 195, 15);
+    }
+    .Amazon:active{
+        background-color: rgb(180, 150, 10);
     }
 </style>
 
@@ -41,6 +57,14 @@
         font-weight: bold;
         border-radius: 5px;
         border: none;
+        cursor: pointer;
+        transition-duration: box-shadow 0.15s;
+    }
+    .GitHub:hover{
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);    
+    }
+    .GitHub:active{
+        opacity: 0.5;
     }
 </style>
 
@@ -60,6 +84,7 @@
         font-weight:bold;
         font-size: 15px;
         margin-right: 10px;
+        cursor: pointer;
     }
     .Download{
         background-color: white;
@@ -70,6 +95,22 @@
         font-size: 16px;
         border-width: 1.5px;
         border-radius: 3px;
+        cursor: pointer;
+        transition: color 0.15s, background-color 0.15s ;
+    }
+    .get-started:hover{
+        background-color: rgb(97, 80, 181);
+    }
+    .get-started:active{
+        background-color: rgb(79, 60, 178);
+    }
+
+    .Download:hover{
+        color : white;
+        background-color: rgb(108, 117, 125);
+    }
+    .Download:active{
+        opacity: 0.6;
     }
 
 </style>
@@ -90,6 +131,8 @@
         font-size: 17px;
         border-radius: 21px;
         border: none;
+        cursor: pointer;
+        transition: background-color 0.15s;
     }
     .LinkedIn-save{
         margin-left: 10px;
@@ -103,8 +146,22 @@
         border-color: rgb(10, 102, 194);
         border-radius: 21px;
         border-width: 1.5px;
+        cursor: pointer;
+        transition:background-color 0.15s;
     }
-
+    .LinkedIn-apply:hover{
+        background-color: rgb(6, 56, 136);
+    }
+    .LinkedIn-save:hover{
+        background-color: rgb(220, 229, 237);
+        border-width: 2.5px;
+    }
+    .LinkedIn-apply:active{
+        opacity: 0.5;
+    }
+    .LinkedIn-save:active{
+        opacity: 0.5;
+    }
 </style>
 
 <button class="LinkedIn-apply">Apply on company website</button>
