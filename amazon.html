@@ -2,10 +2,16 @@
     .Link{
         color: rgb(0, 113, 133);
     }
+    
+    .Link:hover{
+        color: brown;
+    }
+    
     .product{
         font-weight: bold;
         font-size: 30px;
     }
+    
     .price{
         color: rgb(0, 118, 0);
         font-weight: bold;
@@ -14,6 +20,7 @@
     .delivery{
         font-size: 20px;
     }
+    
     .add-to-cart{
         background-color: rgb(255, 216, 20);
         color: black;
@@ -25,7 +32,15 @@
         border-radius: 20px;
         margin-right: 10px;
         cursor: pointer;
+        transition: background-color 0.15s;
     }
+    .add-to-cart:hover{
+        background-color: rgb(247, 196, 30);
+    }
+    .add-to-cart:active{
+        opacity: 0.5;
+    }
+    
     .buy-now{
         background-color: rgb(255, 164, 28);
         color: black;
@@ -36,6 +51,12 @@
         border: none;
         border-radius: 20px;
         cursor: pointer;
+    }
+    .buy-now:hover{
+        background-color: rgb(255, 149, 10);
+    }
+    .buy-now:active{
+        opacity: 0.5;
     }
 </style>
 
